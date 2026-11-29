@@ -18,7 +18,8 @@ building things & vibecoding.
 <summary><h2>research</h2></summary>
 
 - ancient-loans-database [↗](https://hansenvalueinvesting.github.io/ancient-loans-database) | open working database for loans in the ancient world.
-- ancient-taxation-database [↗](https://hansenvalueinvesting.github.io/ancient-taxation-database) | open working database for  taxation in the ancient world. 
+- ancient-taxation-database [↗](https://hansenvalueinvesting.github.io/ancient-taxation-database) | open working database for  taxation in the ancient world.
+- firefly [↗](https://hansenvalueinvesting.github.io/firefly) | a project working to built efficient and reliable memory infrastructure for ai agents.
 
 </details>
 
