@@ -32,7 +32,6 @@ building things & vibecoding.
 - 📈 momentum [↗](https://hansenvalueinvesting.github.io/momentum/) | time-series + cross-sectional momentum modelling.
 - 😈 hades [↗](https://github.com/hansenvalueinvesting/hades) | kronos based financial market tokenizer + inference model.
 - 🌦️ weather-model | multi-model forecast blend for polymarket temperature markets.
-- 🛡️ polyinsurance [↗](https://hansenvalueinvesting.github.io/polyinsurance/) | polymarket scanner + settlement data for near-certain contracts.
 - 🐝 buzzmap [↗](https://hansenvalueinvesting.github.io/buzzmap) | mapping project exploring the impact of urban activity on pollinators.
 
 </details>
