@@ -24,7 +24,7 @@ building things & vibecoding.
 </details>
 
 <details>
-<summary><h2>personal work</h2></summary>
+<summary><h2>personal repos</h2></summary>
 
 - 📈 time-series-momentum [↗](https://hansenvalueinvesting.github.io/time-series-momentum/) | time series momentum model.
 - 📈 post-earnings-announcement-drift [↗](https://hansenvalueinvesting.github.io/post-earnings-announcement-drift/) | post earnings announcement drift model.
@@ -33,11 +33,6 @@ building things & vibecoding.
 - 😈 hades [↗](https://github.com/hansenvalueinvesting/hades) | kronos based financial market tokenizer + inference model.
 - 🌦️ weather-model | multi-model forecast blend for polymarket temperature markets.
 - 🐝 buzzmap [↗](https://hansenvalueinvesting.github.io/buzzmap) | mapping project exploring the impact of urban activity on pollinators.
-
-</details>
-
-<details>
-<summary><h2>personal tools</h2></summary>
 
 - ⏱️ focus-timer [↗](https://hansenvalueinvesting.github.io/focus-timer/) | focus tracker with stats.
 - 💪 tally [↗](https://hansenvalueinvesting.github.io/tally/) | gym and workout tracker.
@@ -50,7 +45,7 @@ building things & vibecoding.
 </details>
 
 <details>
-<summary><h2>other</h2></summary>
+<summary><h2>miscellaneous</h2></summary>
 
 - 🫧 tradingview-delta-bubbles [↗](https://github.com/hansenvalueinvesting/tradingview-delta-bubbles) | tradingview delta bubbles indicator (pine script).
 - 📊 tradingview-volume-profile [↗](https://github.com/hansenvalueinvesting/tradingview-volume-profile) | tradingview volume profile indicator (pine script).
