@@ -15,7 +15,7 @@ building things & vibecoding.
 </details>
 
 <details open>
-<summary><h2>research</h2></summary>
+<summary><h2>personal work + research</h2></summary>
 
 - ancient-loans-database [↗](https://hansenvalueinvesting.github.io/ancient-loans-database) | open working database for loans in the ancient world.
 - ancient-taxation-database [↗](https://hansenvalueinvesting.github.io/ancient-taxation-database) | open working database for  taxation in the ancient world.
@@ -25,7 +25,7 @@ building things & vibecoding.
 </details>
 
 <details>
-<summary><h2>personal repos</h2></summary>
+<summary><h2>miscellaneous</h2></summary>
 
 - 📈 time-series-momentum [↗](https://hansenvalueinvesting.github.io/time-series-momentum/) | time series momentum model.
 - 📈 post-earnings-announcement-drift [↗](https://hansenvalueinvesting.github.io/post-earnings-announcement-drift/) | post earnings announcement drift model.
@@ -41,11 +41,6 @@ building things & vibecoding.
 - 📡 newsfeed [↗](https://hansenvalueinvesting.github.io/newsfeed/) | live 24hr news aggregator. 
 - 📈 charting [↗](https://hansenvalueinvesting.github.io/charting/) | financial charting tool.
 - ⚡ blitz [↗](https://hansenvalueinvesting.github.io/blitz/) | SAT practice gamified scroll feed.
-
-</details>
-
-<details>
-<summary><h2>miscellaneous</h2></summary>
 
 - 🫧 tradingview-delta-bubbles [↗](https://github.com/hansenvalueinvesting/tradingview-delta-bubbles) | tradingview delta bubbles indicator (pine script).
 - 📊 tradingview-volume-profile [↗](https://github.com/hansenvalueinvesting/tradingview-volume-profile) | tradingview volume profile indicator (pine script).
