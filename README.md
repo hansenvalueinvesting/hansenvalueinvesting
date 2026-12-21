@@ -41,6 +41,7 @@ building things & vibecoding.
 - 📡 newsfeed [↗](https://hansenvalueinvesting.github.io/newsfeed/) | live 24hr news aggregator. 
 - 📈 charting [↗](https://hansenvalueinvesting.github.io/charting/) | financial charting tool.
 - ⚡ blitz [↗](https://hansenvalueinvesting.github.io/blitz/) | SAT practice gamified scroll feed.
+- 👁️ eyespy [↗](https://hansenvalueinvesting.github.io/eyespy/) | follow the eyes of people in videos to see where they are looking!
 
 - 🫧 tradingview-delta-bubbles [↗](https://github.com/hansenvalueinvesting/tradingview-delta-bubbles) | tradingview delta bubbles indicator (pine script).
 - 📊 tradingview-volume-profile [↗](https://github.com/hansenvalueinvesting/tradingview-volume-profile) | tradingview volume profile indicator (pine script).
