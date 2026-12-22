@@ -20,7 +20,8 @@ building things & vibecoding.
 - ancient-loans-database [↗](https://hansenvalueinvesting.github.io/ancient-loans-database) | open working database for loans in the ancient world.
 - ancient-taxation-database [↗](https://hansenvalueinvesting.github.io/ancient-taxation-database) | open working database for  taxation in the ancient world.
 - firefly [↗](https://hansenvalueinvesting.github.io/firefly/) | a project working to built efficient and reliable memory infrastructure for ai agents.
-- meridian-terminal [↗](https://hansenvalueinvesting.github.io/meridian-terminal/) | financial data, news, analytics terminal. 
+- meridian-terminal [↗](https://hansenvalueinvesting.github.io/meridian-terminal/) | financial data, news, analytics terminal.
+- hummingbird [↗](https://github.com/hansenvalueinvesting/hummingbird) | free, open-source speech to text app
 
 </details>
 
