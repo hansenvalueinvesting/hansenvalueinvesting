@@ -1,6 +1,8 @@
 # hansen zheng
 
-building things & vibecoding. 
+ai. econ. nature. finance. 
+engineering solutions. 
+learning about persistent memory systems in agentic ai.  
 
 ---
 
