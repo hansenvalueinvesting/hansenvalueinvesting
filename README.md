@@ -17,10 +17,10 @@ building things & vibecoding.
 <details open>
 <summary><h2>personal work + research</h2></summary>
 
-- ancient-loans-database [↗](https://hansenvalueinvesting.github.io/ancient-loans-database) | open working database for loans in the ancient world.
-- ancient-taxation-database [↗](https://hansenvalueinvesting.github.io/ancient-taxation-database) | open working database for  taxation in the ancient world.
-- firefly [↗](https://hansenvalueinvesting.github.io/firefly/) | a project working to built efficient and reliable memory infrastructure for ai agents.
-- - 🐝 buzzmap [↗](https://hansenvalueinvesting.github.io/buzzmap) | mapping project exploring the impact of urban activity on pollinators.
+- 🏛️ ancient-loans-database [↗](https://hansenvalueinvesting.github.io/ancient-loans-database) | open working database for loans in the ancient world.
+- 🏛️ ancient-taxation-database [↗](https://hansenvalueinvesting.github.io/ancient-taxation-database) | open working database for  taxation in the ancient world.
+- 🧠 firefly [↗](https://hansenvalueinvesting.github.io/firefly/) | a project working to built efficient and reliable memory infrastructure for ai agents.
+- 🐝 buzzmap [↗](https://hansenvalueinvesting.github.io/buzzmap) | mapping project exploring the impact of urban activity on pollinators.
 
 </details>
 
@@ -41,7 +41,7 @@ building things & vibecoding.
 - 📈 charting [↗](https://hansenvalueinvesting.github.io/charting/) | financial charting tool.
 - ⚡ blitz [↗](https://hansenvalueinvesting.github.io/blitz/) | SAT practice gamified scroll feed.
 - 👁️ eyespy [↗](https://hansenvalueinvesting.github.io/eyespy/) | follow the eyes of people in videos to see where they are looking!
-- - meridian-terminal [↗](https://hansenvalueinvesting.github.io/meridian-terminal/) | financial data, news, analytics terminal.
+- meridian-terminal [↗](https://hansenvalueinvesting.github.io/meridian-terminal/) | financial data, news, analytics terminal.
 - hummingbird [↗](https://github.com/hansenvalueinvesting/hummingbird) | free, open-source speech to text app
 
 </details>
