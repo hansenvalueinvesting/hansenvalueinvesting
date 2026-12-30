@@ -4,7 +4,7 @@ ai. econ. nature. finance.
 
 engineering solutions. orchestrating agents. 
 
-learning about persistent memory systems in agentic ai.  
+learning about persistent memory systems for agentic ai.  
 
 ---
 <details open>
