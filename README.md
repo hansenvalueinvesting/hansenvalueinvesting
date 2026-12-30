@@ -43,6 +43,7 @@ learning about persistent memory systems in agentic ai.
 - 📡 newsfeed [↗](https://hansenvalueinvesting.github.io/newsfeed/) | live 24hr news aggregator. 
 - 📈 charting [↗](https://hansenvalueinvesting.github.io/charting/) | financial charting tool.
 - ⚡ blitz [↗](https://hansenvalueinvesting.github.io/blitz/) | SAT practice gamified scroll feed.
+- 🔥 prometheus | counterfactual regret minimization ML model for poker. 
 - 👁️ eyespy [↗](https://hansenvalueinvesting.github.io/eyespy/) | follow the eyes of people in videos to see where they are looking!
 - meridian-terminal [↗](https://hansenvalueinvesting.github.io/meridian-terminal/) | financial data, news, analytics terminal.
 - hummingbird [↗](https://github.com/hansenvalueinvesting/hummingbird) | free, open-source speech to text app
