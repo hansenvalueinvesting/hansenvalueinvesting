@@ -28,7 +28,7 @@ learning about persistent memory systems in agentic ai.
 </details>
 
 <details>
-<summary><h2>miscellaneous</h2></summary>
+<summary><h2>miscellaneous side projects</h2></summary>
 
 - 📈 time-series-momentum [↗](https://hansenvalueinvesting.github.io/time-series-momentum/) | time series momentum model.
 - 📈 post-earnings-announcement-drift [↗](https://hansenvalueinvesting.github.io/post-earnings-announcement-drift/) | post earnings announcement drift model.
