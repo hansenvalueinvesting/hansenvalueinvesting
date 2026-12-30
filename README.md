@@ -2,7 +2,7 @@
 
 ai. econ. nature. finance. 
 
-engineering solutions. orchestrating agent swarms. 
+engineering solutions. orchestrating agents. 
 
 learning about persistent memory systems in agentic ai.  
 
