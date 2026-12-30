@@ -11,6 +11,8 @@ learning about persistent memory systems in agentic ai.
 <details open>
 <summary><h2>work</h2></summary>
 
+currently working with The Nature Conservancy and EarthWise Aware on data analytics. 
+
 - 🐞 plant-bug-interactive-map [↗](https://hansenvalueinvesting.github.io/plant-bug-interactive-map/) | arthropod × hostplant relationship visualizer. working with [Earthwise Aware](https://www.earthwiseaware.org/). 
 - 🏸 brightmind [↗](https://hansenvalueinvesting.github.io/brightmind) | app for squash players + coaches. log daily training, mental state, and recovery.
 - 🌿 tnc-hk-geiwai-project | Lut Chau gei wai monitoring data analysis + review. working with [The Nature Conservancy Hong Kong](https://www.tnc.org.hk/en-hk/).
