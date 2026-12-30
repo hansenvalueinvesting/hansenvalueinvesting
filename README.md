@@ -7,7 +7,6 @@ engineering solutions.
 learning about persistent memory systems in agentic ai.  
 
 ---
-
 <details open>
 <summary><h2>work</h2></summary>
 
