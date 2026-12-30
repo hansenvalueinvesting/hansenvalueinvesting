@@ -20,8 +20,7 @@ building things & vibecoding.
 - ancient-loans-database [↗](https://hansenvalueinvesting.github.io/ancient-loans-database) | open working database for loans in the ancient world.
 - ancient-taxation-database [↗](https://hansenvalueinvesting.github.io/ancient-taxation-database) | open working database for  taxation in the ancient world.
 - firefly [↗](https://hansenvalueinvesting.github.io/firefly/) | a project working to built efficient and reliable memory infrastructure for ai agents.
-- meridian-terminal [↗](https://hansenvalueinvesting.github.io/meridian-terminal/) | financial data, news, analytics terminal.
-- hummingbird [↗](https://github.com/hansenvalueinvesting/hummingbird) | free, open-source speech to text app
+- - 🐝 buzzmap [↗](https://hansenvalueinvesting.github.io/buzzmap) | mapping project exploring the impact of urban activity on pollinators.
 
 </details>
 
@@ -34,7 +33,6 @@ building things & vibecoding.
 - 📈 momentum [↗](https://hansenvalueinvesting.github.io/momentum/) | time-series + cross-sectional momentum modelling.
 - 😈 hades [↗](https://github.com/hansenvalueinvesting/hades) | kronos based financial market tokenizer + inference model.
 - 🌦️ weather-model | multi-model forecast blend for polymarket temperature markets.
-- 🐝 buzzmap [↗](https://hansenvalueinvesting.github.io/buzzmap) | mapping project exploring the impact of urban activity on pollinators.
 - ⏱️ focus-timer [↗](https://hansenvalueinvesting.github.io/focus-timer/) | focus tracker with stats.
 - 💪 tally [↗](https://hansenvalueinvesting.github.io/tally/) | gym and workout tracker.
 - 🌊 tide [↗](https://hansenvalueinvesting.github.io/tide/) | private period + cycle tracker.
@@ -43,12 +41,7 @@ building things & vibecoding.
 - 📈 charting [↗](https://hansenvalueinvesting.github.io/charting/) | financial charting tool.
 - ⚡ blitz [↗](https://hansenvalueinvesting.github.io/blitz/) | SAT practice gamified scroll feed.
 - 👁️ eyespy [↗](https://hansenvalueinvesting.github.io/eyespy/) | follow the eyes of people in videos to see where they are looking!
-
-- 🫧 tradingview-delta-bubbles [↗](https://github.com/hansenvalueinvesting/tradingview-delta-bubbles) | tradingview delta bubbles indicator (pine script).
-- 📊 tradingview-volume-profile [↗](https://github.com/hansenvalueinvesting/tradingview-volume-profile) | tradingview volume profile indicator (pine script).
-- 🏛️ ap-latin-summer-vocab [↗](https://hansenvalueinvesting.github.io/ap-latin-summer-vocab/) | AP Latin vocab flashcards (1,089 terms).
-- 🏛️ latin-3-2026-spring-exam-vocab [↗](https://hansenvalueinvesting.github.io/latin-3-2026-spring-exam-vocab/) | Latin 3 spring exam vocab.
-- 📚 hd4eng-2026-spring-exam-vocab [↗](https://hansenvalueinvesting.github.io/hd4eng-2026-spring-exam-vocab/) | 4th form English spring exam vocab.
-- hansemma-2026-summer
+- - meridian-terminal [↗](https://hansenvalueinvesting.github.io/meridian-terminal/) | financial data, news, analytics terminal.
+- hummingbird [↗](https://github.com/hansenvalueinvesting/hummingbird) | free, open-source speech to text app
 
 </details>
