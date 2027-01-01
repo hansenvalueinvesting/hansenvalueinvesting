@@ -24,6 +24,7 @@ learning about persistent memory systems for agentic ai.
 - 🏛️ ancient-taxation-database [↗](https://hansenvalueinvesting.github.io/ancient-taxation-database) | open working database for  taxation in the ancient world.
 - 🧠 firefly [↗](https://hansenvalueinvesting.github.io/firefly/) | a project working to built efficient and reliable memory infrastructure for ai agents.
 - 🐝 buzzmap [↗](https://hansenvalueinvesting.github.io/buzzmap) | mapping project exploring the impact of urban activity on pollinators.
+- squash-ai [↗](https://hansenvalueinvesting.github.io/squash-ai) | machine learning squash match analysis
 
 </details>
 
